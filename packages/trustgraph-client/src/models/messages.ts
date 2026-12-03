@@ -191,7 +191,7 @@ export interface TriplesQueryRequest {
 }
 
 export interface TriplesQueryResponse {
-  response: Triple[];
+  triples: Triple[];
 }
 
 export interface SparqlQueryRequest {
