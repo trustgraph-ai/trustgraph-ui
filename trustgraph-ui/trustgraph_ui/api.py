@@ -41,6 +41,9 @@ class Api:
         self.app.add_routes([
             web.route("*", "/api/v1/{tail:.*}", self.proxy),
         ])
+        self.app.add_routes([
+            web.route("*", "/api/metrics/{path:.*}", self.proxy),
+        ])
 
         self.proxy_routes = []
         for spec in config.get("proxy", []) or []:
