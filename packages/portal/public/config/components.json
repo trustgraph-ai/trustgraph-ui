@@ -72,6 +72,9 @@
     "id": "explain"
   },
   {
+    "id": "action-explorer"
+  },
+  {
     "id": "demo-loader",
     "url": "/plugins/demo-data.iife.js",
     "globalName": "DemoDataPlugin"

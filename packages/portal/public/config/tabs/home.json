@@ -125,6 +125,13 @@
       "paletteKey": "cyan",
       "description": "Execute GraphQL queries against structured data.",
       "target": "urn:component:graphql"
+    },
+    {
+      "title": "Action Explorer",
+      "icon": "⚙",
+      "paletteKey": "emerald",
+      "description": "Browse, invoke and inspect execution actions.",
+      "target": "urn:component:action-explorer"
     }
   ]
 }

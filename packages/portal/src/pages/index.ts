@@ -18,3 +18,4 @@ export { OntologyManagePage } from "./OntologyManagePage";
 export { SchemaPage } from "./SchemaPage";
 export { SparqlPage } from "./SparqlPage";
 export { GraphqlPage } from "./GraphqlPage";
+export { ActionExplorerPage } from "./ActionExplorerPage";
