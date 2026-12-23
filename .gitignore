@@ -23,6 +23,10 @@ dist-ssr
 *.sln
 *.sw?
 *~
+.claude/
+trustgraph-ui/build/
+trustgraph-ui/trustgraph_ui.egg-info/
+trustgraph-ui/trustgraph_ui/ui/
 
 packages/portal/public/plugins/*.js
 packages/portal/public/plugins/*.png

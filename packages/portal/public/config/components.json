@@ -75,6 +75,9 @@
     "id": "action-explorer"
   },
   {
+    "id": "orchestrator"
+  },
+  {
     "id": "demo-loader",
     "url": "/plugins/demo-data.iife.js",
     "globalName": "DemoDataPlugin"

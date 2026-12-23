@@ -132,6 +132,13 @@
       "paletteKey": "emerald",
       "description": "Browse, invoke and inspect execution actions.",
       "target": "urn:component:action-explorer"
+    },
+    {
+      "title": "Orchestrator",
+      "icon": "⚡",
+      "paletteKey": "amber",
+      "description": "Execute goals with the plan-and-execute orchestrator.",
+      "target": "urn:component:orchestrator"
     }
   ]
 }
