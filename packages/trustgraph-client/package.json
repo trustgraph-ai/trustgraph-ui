@@ -46,6 +46,7 @@
     "jiti": "^2.6.1",
     "prettier": "^3.6.2",
     "rollup": "^4.9.0",
+    "rollup-plugin-dts": "^6.5.1",
     "tslib": "^2.6.2",
     "typescript": "^5.3.3",
     "typescript-eslint": "^8.46.0",
