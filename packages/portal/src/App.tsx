@@ -3,7 +3,7 @@ import { Routes, Route, Navigate, useNavigate, useLocation } from "react-router-
 import { Header, StatusBar, Toaster, useGraphData, toast, WorkspaceSwitcher, ActionButtonBar, ThemeProvider, useTheme } from "@trustgraph/trustkit";
 import { useLogout, useWorkspaceSync } from "@trustgraph/react-state";
 import { useThemeSettings, ThemePanel } from "./components/ThemePanel";
-import { WelcomePage, DocsViewer, SearchPage, IngestPage, ExploreView, GraphRagPage, DocRagPage, AgentPage, GraphView, QueryView, ExplainView, DataView, OntologyView, RawGraphPage, PromptPage, AgentConfigPage, OntologyManagePage, SchemaPage, SparqlPage, GraphqlPage, ActionExplorerPage } from "./pages";
+import { WelcomePage, DocsViewer, SearchPage, IngestPage, ExploreView, GraphRagPage, DocRagPage, AgentPage, GraphView, QueryView, ExplainView, DataView, OntologyView, RawGraphPage, PromptPage, AgentConfigPage, OntologyManagePage, SchemaPage, SparqlPage, GraphqlPage, ActionExplorerPage, OrchestratorPage } from "./pages";
 
 import { CardGrid } from "./components/CardGrid";
 import { PluginErrorBoundary } from "./RemotePlugin";
@@ -35,6 +35,7 @@ const BUILTIN_COMPONENTS = new Map<string, ComponentType<{ config?: unknown }>>(
   ["query", QueryView as ComponentType<{ config?: unknown }>],
   ["explain", ExplainView as ComponentType<{ config?: unknown }>],
   ["action-explorer", ActionExplorerPage as ComponentType<{ config?: unknown }>],
+  ["orchestrator", OrchestratorPage as ComponentType<{ config?: unknown }>],
 ]);
 
 export default function App() {

@@ -38,5 +38,9 @@
   {
     "target": "urn:component:action-explorer",
     "component": "action-explorer"
+  },
+  {
+    "target": "urn:component:orchestrator",
+    "component": "orchestrator"
   }
 ]
